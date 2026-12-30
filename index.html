@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三角形五心互動探索</title>
+<meta name="description" content="拖曳頂點，觀察三角形外心、內心、重心、垂心、旁心在銳角、直角、鈍角三角形中的位置，並驗證內切圓半徑公式與重心 2:1 性質。">
+<meta property="og:title" content="三角形五心互動探索">
+<meta property="og:description" content="外心、內心、重心、垂心、旁心互動教材：銳角、直角、鈍角三角形對照，內切圓 r·s 面積公式，重心 2:1。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f4ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,6 60,56 4,56' fill='%23fffdf8' stroke='%231f2328' stroke-width='5' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='39' r='6' fill='%23c05621'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript>此網頁需要啟用 JavaScript 才能操作。</noscript>
+<header>
+  <h1>三角形五心互動探索</h1>
+  <div class="sub">拖曳頂點 A、B、C，觀察外心、內心、重心、垂心、旁心如何隨三角形形狀改變</div>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<main>
+  <section class="card">
+    <div class="toolbar">
+      <span class="lab">範例：</span>
+      <button data-p="acute">銳角</button>
+      <button data-p="right">直角</button>
+      <button data-p="obtuse">鈍角</button>
+      <label><input type="checkbox" id="snap" checked>格點吸附</label>
+      <span class="badge" id="badge"></span>
+    </div>
+    <svg id="svg" viewBox="0 0 600 480" aria-label="三角形作圖區">
+      <defs><clipPath id="clip"><rect x="0" y="0" width="600" height="480"/></clipPath></defs>
+      <g id="grid"></g>
+      <g id="layer" clip-path="url(#clip)"></g>
+    </svg>
+    <div id="opts"></div>
+    <div class="hint">開啟「格點吸附」時頂點落在整數格點上，容易做出剛好 90° 的直角三角形。</div>
+  </section>
+  <section class="card info" id="info"></section>
+</main>
+
+<footer>三角形五心互動探索 ・ 純前端網頁，無需安裝、不蒐集任何資料 ・ 以 MIT 授權釋出</footer>
+<script src="app.js"></script>
+</body>
+</html>

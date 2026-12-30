@@ -1,0 +1,53 @@
+:root{--bg:#f6f4ee;--panel:#fff;--ink:#1f2328;--mut:#6b6f76;--line:#ddd7c8;--acc:#2b6cb0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+header{max-width:1120px;margin:0 auto;padding:16px 16px 4px}
+h1{font-size:21px;margin:0;letter-spacing:.02em}
+.sub{color:var(--mut);font-size:13px}
+nav.tabs{max-width:1120px;margin:0 auto;padding:10px 16px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 14px;border-radius:999px;font-size:15px;cursor:pointer;font-family:inherit}
+nav.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{max-width:1120px;margin:0 auto;padding:0 16px 28px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:840px){main{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}
+.toolbar .lab{font-size:13px;color:var(--mut)}
+.toolbar button{border:1px solid var(--line);background:#faf9f5;padding:5px 11px;border-radius:8px;font-size:14px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.toolbar button:active{background:#eee}
+.toolbar label{font-size:14px;display:inline-flex;align-items:center;gap:4px;cursor:pointer;user-select:none}
+.badge{margin-left:auto;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:#edf2f7;color:#2d3748;white-space:nowrap}
+.badge.acute{background:#e6f4ea;color:#22663a}.badge.right{background:#fff3d6;color:#8a5a00}.badge.obtuse{background:#fde8e8;color:#9b2c2c}
+#opts{display:flex;flex-wrap:wrap;gap:6px 14px;padding:8px 12px;border-top:1px solid var(--line);font-size:14px;min-height:0}
+#opts:empty{display:none}
+svg{display:block;width:100%;height:auto;touch-action:none;background:#fffdf8;user-select:none;-webkit-user-select:none}
+.hint{font-size:12.5px;color:var(--mut);padding:6px 12px 10px}
+.info{padding:16px 18px}
+.info h2{font-size:18px;margin:0 0 6px}
+.info h3{font-size:15px;margin:16px 0 6px}
+.info p{margin:6px 0;font-size:15px}
+table.cases{width:100%;border-collapse:collapse;margin:8px 0;font-size:14.5px}
+table.cases th,table.cases td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+table.cases th{white-space:nowrap;font-weight:600;width:7.5em;background:#faf9f5}
+table.cases tr.on th,table.cases tr.on td{background:#fff6d9}
+table.cases tr.on th::before{content:"▶ ";color:#c05621}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px;margin:8px 0}
+.nums div{background:#f7f6f2;border-radius:8px;padding:6px 9px;font-size:14px;font-variant-numeric:tabular-nums}
+.nums b{font-weight:600}
+.formula{background:#f3f7fc;border-left:4px solid var(--acc);border-radius:6px;padding:10px 12px;margin:10px 0;font-size:15px;line-height:1.9}
+.formula .big{font-size:18px;font-weight:700}
+.hl{background:#fff6d9;border-radius:6px;padding:7px 10px}
+.tip{color:var(--mut);font-size:13.5px;border-top:1px dashed var(--line);margin-top:12px;padding-top:8px}
+table.ratio{border-collapse:collapse;width:100%;font-size:14.5px;margin:8px 0;font-variant-numeric:tabular-nums}
+table.ratio th,table.ratio td{border:1px solid var(--line);padding:6px 8px;text-align:center}
+table.ratio th{background:#faf9f5}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;vertical-align:-1px;margin-right:4px}
+.warn{color:#9b2c2c;font-weight:600}
+footer{max-width:1120px;margin:0 auto;padding:0 16px 28px;color:var(--mut);font-size:12.5px;text-align:center}
+footer a{color:var(--mut)}
+noscript{display:block;max-width:1120px;margin:10px auto;padding:10px 16px;color:#9b2c2c}
+#opts{align-items:center}
+.tgl{border:1.5px solid #2b6cb0;background:#fff;color:#2b6cb0;padding:6px 14px;border-radius:999px;font-size:14.5px;font-weight:600;cursor:pointer;font-family:inherit;min-height:36px}
+.tgl.on{background:#2b6cb0;color:#fff}
+.tgl.play{border-color:#9b2c2c;color:#9b2c2c}
+.tgl.play:hover{background:#fdf0f0}
